@@ -77,52 +77,21 @@ Data is a big part of what I do, but curiosity doesn't stop at analytics. I enjo
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <table width="100%" border="1" cellpadding="12" cellspacing="0">
-    <tr><td>
-      <h3>📊 Customer Churn &amp; Retention Analysis</h3>
-      <p>Explore customer churn patterns, retention behaviour and the factors linked to customer attrition.</p>
-      <p><img src="https://img.shields.io/badge/SQL-0F766E?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=black" alt="Power BI"/></p>
-      <p><sub>Repository link will be added when the project repo is published.</sub></p>
-    </td></tr>
-  </table>
-</td>
-<td width="50%" valign="top">
-  <table width="100%" border="1" cellpadding="12" cellspacing="0">
-    <tr><td>
-      <h3>💳 Credit Card Financial &amp; Customer Analytics</h3>
-      <p>Analyze customer profiles and transaction data to uncover spending patterns and financial insights.</p>
-      <p><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&amp;logo=powerbi&amp;logoColor=black" alt="Power BI"/></p>
-      <p><a href="https://github.com/databyajay/Credit-Card-Financial-Customer-Analytics">↗ View Repository</a></p>
-    </td></tr>
-  </table>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <table width="100%" border="1" cellpadding="12" cellspacing="0">
-    <tr><td>
-      <h3>🛒 E-Commerce Revenue &amp; Customer Intelligence</h3>
-      <p>Explore e-commerce revenue performance and turn business data into actionable insights.</p>
-      <p><img src="https://img.shields.io/badge/Revenue_Analytics-0891B2?style=flat-square" alt="Revenue Analytics"/> <img src="https://img.shields.io/badge/Business_Insights-7C3AED?style=flat-square" alt="Business Insights"/></p>
-      <p><a href="https://github.com/databyajay/ecommerce-revenue-intelligence">↗ View Repository</a></p>
-    </td></tr>
-  </table>
-</td>
-<td width="50%" valign="top">
-  <table width="100%" border="1" cellpadding="12" cellspacing="0">
-    <tr><td>
-      <h3>📈 Maharashtra Unemployment Analysis</h3>
-      <p>Study unemployment trends across Maharashtra and highlight meaningful regional patterns.</p>
-      <p><img src="https://img.shields.io/badge/Data_Analysis-0F766E?style=flat-square" alt="Data Analysis"/> <img src="https://img.shields.io/badge/Maharashtra-7C3AED?style=flat-square" alt="Maharashtra"/></p>
-      <p><a href="https://github.com/databyajay/Maharashtra-Unemployment-Analysis">↗ View Repository</a></p>
-    </td></tr>
-  </table>
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="projects.svg?v=3" width="100%" alt="Premium featured analytics project cards"/>
+</div>
+
+<div align="center">
+
+<a href="https://github.com/databyajay/Credit-Card-Financial-Customer-Analytics"><img src="https://img.shields.io/badge/01_Credit_Card_Analytics-View_Repository-a78bfa?style=for-the-badge&logo=github&logoColor=white" alt="Credit Card Analytics repository"/></a>
+<a href="https://github.com/databyajay/ecommerce-revenue-intelligence"><img src="https://img.shields.io/badge/02_E--Commerce_Intelligence-View_Repository-f472b6?style=for-the-badge&logo=github&logoColor=white" alt="E-Commerce repository"/></a>
+<a href="https://github.com/databyajay/Maharashtra-Unemployment-Analysis"><img src="https://img.shields.io/badge/03_Unemployment_Analysis-View_Repository-34d399?style=for-the-badge&logo=github&logoColor=white" alt="Unemployment analysis repository"/></a>
+
+</div>
+
+<div align="center">
+  <sub>Customer Churn &amp; Retention is currently showcased as a case study; its repository link will be added when published.</sub>
+</div>
 
 <div align="center">
 
