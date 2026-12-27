@@ -12,56 +12,34 @@
 
 ---
 
-## About Me
+## A Little About Me
 
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-  <img src="assets/ajay-portrait.png" width="220" alt="Ajay Sharma avatar"/>
+  <img src="assets/ajay-profile-portrait.jpg" width="230" alt="Ajay Sharma portrait"/>
   <br/><br/>
   <b>Ajay Sharma</b><br/>
   <sub>Mumbai, India · Analytics Career Connect (ACC)</sub>
 </td>
 <td width="70%" valign="middle">
 
-I'm an aspiring analyst interested in turning data into meaningful insights and practical business understanding.
+Hey! I'm Ajay — curious by nature, always learning, and someone who enjoys turning ideas into things that actually work.
 
-I enjoy exploring datasets, identifying patterns, building dashboards and communicating findings in a clear, useful way.
+Beyond analytics, I like exploring new technology, experimenting with digital tools, building small projects, and figuring out how products and apps come together. I enjoy learning by doing and finding creative ways to solve everyday problems.
 
-- **Focus:** Data analysis, business insights and reporting
-- **Approach:** Explore → Analyze → Visualize → Communicate
-- **Toolkit:** Excel, SQL, Python, Power BI and Tableau
+- **Things I enjoy:** Exploring tech, trying new tools, building digital projects
+- **What keeps me curious:** How data, design and technology connect
+- **My learning style:** Stay curious → Experiment → Build → Improve
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-  <img src="line-art-me.svg?v=1" width="100%" alt="Animated neon line-art portrait of Ajay pointing toward an analytics workflow"/>
-  <sub>Me, in motion — from raw data to meaningful insights.</sub>
+  <img src="line-art-me.svg?v=2" width="100%" alt="Animated line-art portrait of Ajay"/>
+  <sub>Curiosity in motion — always exploring, learning and building.</sub>
 </div>
-
-<table>
-<tr>
-<td width="32%" align="center" valign="middle">
-  <img src="assets/ajay-portrait.png" width="230" alt="Ajay Sharma portrait"/>
-  <br/>
-  <b>Ajay Sharma</b><br/>
-  <sub> Mumbai, India · Analytics Career Connect (ACC)</sub>
-</td>
-<td width="68%" valign="middle">
-
-I'm an aspiring analyst interested in turning data into meaningful insights and practical business understanding.
-
-I enjoy exploring datasets, identifying patterns, building dashboards and communicating findings in a clear, useful way.
-
-- **Focus:** Data analysis, business insights and reporting
-- **Approach:** Explore → Analyze → Visualize → Communicate
-- **Currently working with:** Excel, SQL, Python, Power BI and Tableau
-
-</td>
-</tr>
-</table>
 
 ---
 
