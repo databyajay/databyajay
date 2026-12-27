@@ -48,7 +48,7 @@ I enjoy exploring datasets, identifying patterns, building dashboards and commun
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
-  <img src="assets/ajay-portrait.png" width="210" alt="Ajay Sharma illustrated avatar"/>
+  <img src="assets/ajay-ascii.svg?v=1" width="210" alt="Ajay Sharma neon ASCII-style avatar"/>
   <br/><br/>
   <b>The person behind the dashboards</b>
 </td>
