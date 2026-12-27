@@ -16,8 +16,8 @@
 
 <table>
 <tr>
-<td width="30%" align="center" valign="middle">
-  <img src="assets/ajay-profile.jpg" width="230" alt="Ajay Sharma — professional portrait"/>
+<td width="34%" align="center" valign="middle">
+  <img src="assets/ajay-profile.jpg" width="270" alt="Ajay Sharma — professional portrait"/>
   <br/><br/>
   <b>Ajay Sharma</b><br/>
   <sub>Mumbai, India · Analytics Career Connect (ACC)</sub>
