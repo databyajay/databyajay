@@ -16,6 +16,33 @@
 
 <table>
 <tr>
+<td width="30%" align="center" valign="middle">
+  <img src="assets/ajay-portrait.png" width="220" alt="Ajay Sharma avatar"/>
+  <br/><br/>
+  <b>Ajay Sharma</b><br/>
+  <sub>Mumbai, India · Analytics Career Connect (ACC)</sub>
+</td>
+<td width="70%" valign="middle">
+
+I'm an aspiring analyst interested in turning data into meaningful insights and practical business understanding.
+
+I enjoy exploring datasets, identifying patterns, building dashboards and communicating findings in a clear, useful way.
+
+- **Focus:** Data analysis, business insights and reporting
+- **Approach:** Explore → Analyze → Visualize → Communicate
+- **Toolkit:** Excel, SQL, Python, Power BI and Tableau
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+  <img src="line-art-me.svg?v=1" width="100%" alt="Animated neon line-art portrait of Ajay pointing toward an analytics workflow"/>
+  <sub>Me, in motion — from raw data to meaningful insights.</sub>
+</div>
+
+<table>
+<tr>
 <td width="32%" align="center" valign="middle">
   <img src="assets/ajay-portrait.png" width="230" alt="Ajay Sharma portrait"/>
   <br/>
