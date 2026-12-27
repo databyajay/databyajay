@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="320" viewBox="0 0 1000 320">
+
+<defs>
+ <linearGradient id="aurora" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".52" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#22d3ee" stop-opacity=".22"/><stop offset="1" stop-color="#0d0e16" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#64748b" opacity=".22"/></pattern>
+ <style>
+ .bg{fill:#0d0e16}.card{fill:#111522;stroke:#293449;stroke-width:1.2}.muted{fill:#94a3b8;font:14px Arial,sans-serif}.white{fill:#f8fafc;font-family:Arial,sans-serif}.small{font:12px Arial,sans-serif;fill:#94a3b8}.head{font:bold 26px Arial,sans-serif;fill:#f8fafc}.accent{fill:url(#aurora)}.line{stroke:#334155;stroke-width:1}
+ .pulse{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.35}}
+ .float{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-7px)}}
+ .glow{filter:drop-shadow(0 0 8px #22d3ee)}
+ .reveal{animation:reveal 1.4s ease-out both}@keyframes reveal{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+ </style>
+</defs>
+<rect width="1000" height="320" rx="22" class="bg"/><rect width="1000" height="320" rx="22" fill="url(#dots)"/>
+
+<rect x="18" y="18" width="464" height="284" rx="18" class="card"/><rect x="500" y="18" width="482" height="284" rx="18" class="card"/>
+<text x="42" y="58" class="head">What I work on</text><text x="42" y="82" class="small">Mumbai, India  •  Analytics Career Connect (ACC)</text>
+<rect x="40" y="112" width="420" height="46" rx="11" fill="#171f30"/><rect x="52" y="120" width="30" height="30" rx="8" fill="#173746"/><text x="67" y="140" text-anchor="middle" font-size="11" fill="#67e8f9">01</text><text x="96" y="131" class="white" font-size="14" font-weight="700">Data analysis</text><text x="96" y="147" class="small">Explore, clean and interpret datasets</text><rect x="40" y="170" width="420" height="46" rx="11" fill="#171f30"/><rect x="52" y="178" width="30" height="30" rx="8" fill="#173746"/><text x="67" y="198" text-anchor="middle" font-size="11" fill="#67e8f9">02</text><text x="96" y="189" class="white" font-size="14" font-weight="700">Business insights</text><text x="96" y="205" class="small">Translate findings into useful decisions</text><rect x="40" y="228" width="420" height="46" rx="11" fill="#171f30"/><rect x="52" y="236" width="30" height="30" rx="8" fill="#173746"/><text x="67" y="256" text-anchor="middle" font-size="11" fill="#67e8f9">03</text><text x="96" y="247" class="white" font-size="14" font-weight="700">Reporting &amp; BI</text><text x="96" y="263" class="small">Build clear dashboards and reports</text><text x="526" y="58" class="head">Beyond the dashboards</text><text x="526" y="82" class="small">Things I enjoy exploring and learning</text><circle cx="540" cy="116" r="5" fill="url(#aurora)"/><text x="558" y="121" class="white" font-size="14" font-weight="700">Exploring datasets</text><text x="558" y="137" class="small">Finding patterns in real-world data</text><circle cx="540" cy="159" r="5" fill="url(#aurora)"/><text x="558" y="164" class="white" font-size="14" font-weight="700">Building dashboards</text><text x="558" y="180" class="small">Turning analysis into clear visuals</text><circle cx="540" cy="202" r="5" fill="url(#aurora)"/><text x="558" y="207" class="white" font-size="14" font-weight="700">Business trend discovery</text><text x="558" y="223" class="small">Understanding markets and customers</text><circle cx="540" cy="245" r="5" fill="url(#aurora)"/><text x="558" y="250" class="white" font-size="14" font-weight="700">Learning new tools</text><text x="558" y="266" class="small">Experimenting with analytics workflows</text></svg>
