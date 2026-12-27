@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<defs>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#22d3ee" stop-opacity=".2"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+ <style>
+ .bg{fill:#0b1120}.panel{fill:#111b2e;stroke:#334155}.label{font:700 26px Arial,sans-serif;fill:#f8fafc}.sub{font:15px Arial,sans-serif;fill:#9eabc1}.neon{stroke:url(#neon);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+ .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4.8s ease forwards, shimmer 4s ease-in-out 4.8s infinite}
+ .draw2{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 4s ease .6s forwards}
+ .float{animation:float 5s ease-in-out infinite;transform-origin:270px 210px}
+ .hair{animation:hair 3.6s ease-in-out infinite;transform-origin:268px 100px}
+ .blink{animation:blink 5s infinite;transform-origin:center}
+ .pulse{animation:pulse 3s ease-in-out infinite}
+ @keyframes draw{to{stroke-dashoffset:0}}@keyframes shimmer{50%{opacity:.45}}
+ @keyframes float{50%{transform:translateY(-7px)}}@keyframes hair{50%{transform:rotate(1.5deg) translateX(2px)}}
+ @keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}
+ @keyframes pulse{50%{opacity:.35}}
+ </style>
+</defs>
+<rect width="1200" height="420" rx="24" class="bg"/><rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#29364c"/>
+<circle cx="270" cy="190" r="190" fill="url(#halo)"/>
+<g class="float">
+ <!-- shoulders and hoodie -->
+ <path class="neon draw" d="M120 375 Q128 300 180 276 L218 258 Q260 284 306 258 L350 276 Q410 302 420 375"/>
+ <path class="neon draw2" d="M190 280 Q210 326 270 337 Q330 326 350 280 M220 264 L235 308 L270 337 L305 308 L320 264"/>
+ <!-- neck and face -->
+ <path class="neon draw" d="M235 228 L235 267 Q270 292 305 267 L305 228"/>
+ <path class="neon draw" d="M204 132 Q198 153 205 196 Q214 246 270 257 Q326 246 335 196 Q342 153 336 132 Q326 70 270 68 Q214 70 204 132Z"/>
+ <!-- hair shape -->
+ <g class="hair"><path class="neon draw2" d="M204 142 Q186 112 202 83 Q212 42 258 42 Q301 30 333 65 Q356 92 337 143 Q330 112 315 98 Q295 117 271 106 Q245 125 220 112 Q213 128 204 142Z"/></g>
+ <!-- face details -->
+ <g class="blink"><path class="neon draw2" d="M229 167 Q243 158 256 167 M285 167 Q298 158 311 167"/></g>
+ <path class="neon draw2" d="M269 169 L263 195 L276 197 M250 218 Q270 229 291 218"/>
+ <!-- pointing arm -->
+ <path class="neon draw" d="M344 290 Q392 278 425 238 L474 188 Q488 174 500 184 Q510 196 496 209 L460 247 Q430 299 378 325"/>
+ <path class="neon draw2" d="M474 188 L522 170 Q535 164 541 174 Q545 185 532 191 L498 208"/>
+ <path class="neon draw2" d="M485 204 L516 201 Q530 200 532 211 Q533 222 519 224 L488 226"/>
+</g>
+<!-- dashboard target -->
+<g transform="translate(650 94)">
+ <rect width="450" height="250" rx="18" class="panel"/>
+ <text x="28" y="42" class="sub" letter-spacing="2">THE ANALYST WORKFLOW</text>
+ <path d="M28 65H420" stroke="#334155"/>
+ <g transform="translate(30 90)">
+  <rect width="112" height="112" rx="12" fill="#17243a" stroke="#334155"/><path d="M22 78V56H38V78 M48 78V30H64V78 M74 78V44H90V78" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round"/><text x="56" y="100" text-anchor="middle" fill="#a7b1c7" font-size="11" font-family="Arial">DATA</text>
+  <path d="M130 56H164" class="neon"/><path d="M156 48L166 56L156 64" class="neon"/>
+  <rect x="180" width="112" height="112" rx="12" fill="#17243a" stroke="#334155"/><path d="M200 30H272 M200 50H262 M200 70H250" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/><text x="236" y="100" text-anchor="middle" fill="#a7b1c7" font-size="11" font-family="Arial">INSIGHTS</text>
+  <path d="M310 56H344" class="neon"/><path d="M336 48L346 56L336 64" class="neon"/>
+  <rect x="360" width="30" height="112" rx="8" fill="#17243a" stroke="#334155"/><path d="M370 76L378 61L384 67" fill="none" stroke="#f472b6" stroke-width="3"/>
+ </g>
+ <text x="28" y="230" fill="#67e8f9" font-size="13" font-family="Arial">EXPLORE  →  ANALYZE  →  VISUALIZE  →  DECIDE</text>
+</g>
+<text x="54" y="400" class="sub">AJAY SHARMA  /  DATA • BUSINESS • INSIGHTS</text>
+<circle cx="1125" cy="50" r="6" fill="#34d399" class="pulse"/>
+</svg>
